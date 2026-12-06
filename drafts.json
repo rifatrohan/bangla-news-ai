@@ -1,14 +1,32 @@
 {
-  "created_at": "2026-12-05T23:43:52.586367+00:00",
-  "count": 5,
+  "created_at": "2026-12-06T04:57:58.835618+00:00",
+  "count": 4,
   "drafts": [
     {
       "source": "BBC Bangla",
-      "title": "বান্দরবান সীমান্তে অভিযান চলছে, স্বরাষ্ট্রমন্ত্রী বললেন দুই দেশ জড়িত, নতুন ভিডিও কেএনএফ-এর",
-      "link": "https://www.bbc.com/bengali/articles/cj20qlw5kwxro?at_medium=RSS&at_campaign=rss",
-      "description": "বাংলাদেশের রাঙ্গামাটি ও বান্দরবান জেলার মধ্যবর্তী স্থান এবং ভারত ও মিয়ানমার সীমান্তবর্তী হাতিছড়া পাড়া এলাকায় নিখোঁজ বিজিবি সদস্য ও দুই বেসামরিক ব্যক্তির সন্ধানে এখনো অভিযান চলছে বলে জানিয়েছে সরকার। ওই তিনজনের জীবিত থাকার ভিডিও পাওয়া গেছে জানিয়ে বাংলাদেশের স্বরাষ্ট্রমন্ত্রী অভিযোগ করেছেন, দুইটি দেশ হামলাকারীদের সহযোগিতা করছে।",
-      "published": "Sat, 05 Dec 2026 11:25:57 GMT",
-      "ai_summary": "রাষ্ট্রমন্ত্রী অভিযোগ করেছেন, দুইটি দেশ হামলাকারীদের সহযোগিতা",
+      "title": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী",
+      "link": "https://www.bbc.com/bengali/articles/c6wy482zl8w2o?at_medium=RSS&at_campaign=rss",
+      "description": "যুক্তরাষ্ট্রে  চলতি বছরের শুরুর দিকে ট্রাম্প প্রশাসন জানিয়েছিল, হাসানের মৃত্যুদণ্ড কার্যকরের ঘটনা সরাসরি সম্প্রচার করা হবে। তবে ব্যাপক সমালোচনার মুখে প্রেসিডেন্ট ডোনাল্ড ট্রাম্প সেই পরিকল্পনা বাতিল করেন। সেনাবাহিনীর এক সংবাদ বিজ্ঞপ্তিতে বলা হয়েছে, শনিবার স্থানীয় সময় বেলা ১টা ১৭ মিনিটে ৫৬ বছর বয়সী হাসানকে মৃত ঘোষণা করা হয়।",
+      "published": "Sun, 06 Dec 2026 03:55:27 GMT",
+      "ai_summary": "যুক্তরাষ্ট্রে ফায়ারিং স্কোয়াডে",
+      "approval_status": "pending"
+    },
+    {
+      "source": "BBC Bangla",
+      "title": "পত্রিকা: 'কেএনএফের চার শর্ত'",
+      "link": "https://www.bbc.com/bengali/articles/c6lymv03nd9ro?at_medium=RSS&at_campaign=rss",
+      "description": "আজ রবিবার, ৬ই ডিসেম্বর ঢাকার পত্রিকাগুলোয় প্রাধান্য পেয়েছে পার্বত্য চট্টগ্রামে কেএনএফের হাতে বিজিবি সদস্যসহ তিনজন জিম্মি হওয়ার ঘটনা, তাদের মুক্তিতে সংগঠনটির আলোচিত শর্ত এবং পাহাড়ে নিরাপত্তা পরিস্থিতি।",
+      "published": "Sun, 06 Dec 2026 02:48:05 GMT",
+      "ai_summary": "Hill Tracts, the discussed conditions by the organization for",
+      "approval_status": "pending"
+    },
+    {
+      "source": "BBC Bangla",
+      "title": "পাকিস্তানের যে গুরুদুয়ারা প্রায় ৮০ বছর ধরে রক্ষণাবেক্ষণ করেছেন মুসলিমরা",
+      "link": "https://www.bbc.com/bengali/articles/c62l5g24vlezo?at_medium=RSS&at_campaign=rss",
+      "description": "পাকিস্তান গঠন হওয়ার প্রায় ৮০ বছর পর সাধারণ মানুষের জন্য খুলে দেওয়া হয়েছে গুরুদুয়ারা শ্রী খাড়া সাহিব। স্থানীয় মুসলমানরাই এত বছর এই ঐতিহাসিক গুরুদুয়ারাটি রক্ষা করে এসেছেন।",
+      "published": "Sun, 06 Dec 2026 01:50:12 GMT",
+      "ai_summary": "পাকিস্তান রাষ্ট্র গঠনের প্রায় ৮০ বছর পর",
       "approval_status": "pending"
     },
     {
@@ -17,34 +35,7 @@
       "link": "https://www.bbc.com/bengali/articles/cw5y138p19klo?at_medium=RSS&at_campaign=rss",
       "description": "একদিকে শেখ হাসিনার দেশে ফেরার ঘোষণাকে ঘিরে আলোচনা, অন্যদিকে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতাকর্মীদের দেশে প্রবেশের খবর; সব মিলিয়ে সীমান্তের পরিস্থিতি এখন কেমন?",
       "published": "Sat, 05 Dec 2026 05:07:22 GMT",
-      "ai_summary": "বিবিসি বাংলার এক প্রতিবেদনে জানা গেছে, শেখ",
-      "approval_status": "pending"
-    },
-    {
-      "source": "BBC Bangla",
-      "title": "হরমুজ প্রণালিতে মার্কিন যুদ্ধবিমান ভূপাতিত হওয়া ও পাইলটকে উদ্ধার নিয়ে কী বলছে যুক্তরাষ্ট্র ও ইরান",
-      "link": "https://www.bbc.com/bengali/articles/cqly42v20e85o?at_medium=RSS&at_campaign=rss",
-      "description": "ডোনাল্ড ট্রাম্প বলেছেন, পাইলট \"খুব ভালো আছেন\" এবং \"বিমানটির ঠিক কী হয়েছে তা কেউ জানে না\"।",
-      "published": "Sat, 05 Dec 2026 13:57:56 GMT",
-      "ai_summary": ":\n    *   *Sentence 1:* হর",
-      "approval_status": "pending"
-    },
-    {
-      "source": "BBC Bangla",
-      "title": "সাবেক স্বামী ও তার পরিবারের পেছনে লাখ লাখ টাকা খরচ, এরপর তারা তাকে হত্যা করে নৃশংসভাবে",
-      "link": "https://www.bbc.com/bengali/articles/cwn837zx71k8o?at_medium=RSS&at_campaign=rss",
-      "description": "অ্যাবি চোইয়ের হত্যাকাণ্ড হংকংকে কাঁপিয়ে দেওয়া সবচেয়ে কুখ্যাত হত্যাকাণ্ডগুলোর মধ্যে অন্যতম।",
-      "published": "Sat, 05 Dec 2026 10:14:20 GMT",
-      "ai_summary": "হংকং কাঁপিয়ে দেওয়া",
-      "approval_status": "pending"
-    },
-    {
-      "source": "BBC Bangla",
-      "title": "আরব দুনিয়ায় এআই যেভাবে ধর্মীয় দিকনির্দেশনায় ব্যবহার করা হচ্ছে",
-      "link": "https://www.bbc.com/bengali/articles/cmvg2nxl55nro?at_medium=RSS&at_campaign=rss",
-      "description": "কৃত্রিম বুদ্ধিমত্তা বা এআই কিছু মুসলিমের জন্য ধর্মীয় দিকনির্দেশনা পাওয়ার পদ্ধতিটাই বদলে দিচ্ছে।",
-      "published": "Sat, 05 Dec 2026 08:43:06 GMT",
-      "ai_summary": "এআই-এর ব্যবহার লক্ষ্য করা যাচ্ছে।",
+      "ai_summary": "বিবিসি বাংলার এক প্রতিবেদন অনুযায়ী, সাবেক প্রধানমন্ত্রী শেখ",
       "approval_status": "pending"
     }
   ]
