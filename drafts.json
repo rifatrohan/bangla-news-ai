@@ -1,5 +1,33 @@
 {
-  "created_at": "2026-12-24T13:02:04.735292+00:00",
-  "count": 0,
-  "drafts": []
+  "created_at": "2026-12-24T22:26:18.704843+00:00",
+  "count": 3,
+  "drafts": [
+    {
+      "source": "BBC Bangla",
+      "title": "বাংলাদেশে ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত, বললেন রিজভী",
+      "link": "https://www.bbc.co.uk/bengali/live/cm5yyx59ndelt?at_medium=RSS&at_campaign=rss",
+      "description": "বাংলাদেশ সম্প্রতি ড্রোন ব্যবহার করে বোমা বিস্ফোরণের চেষ্টা হয়েছে জানিয়ে ওই ঘটনার পেছনে বিদেশি গোয়েন্দা সংস্থার এজেন্টরা জড়িত বলে মন্তব্য করেছেন বিএনপির ভারপ্রাপ্ত মহাসচিব রুহুল কবির রিজভী। এদিকে, বরগুনা শহরে পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের স্থানীয় কর্মী-সমর্থকদের দফায় দফায় সংঘর্ষ হয়েছে।",
+      "published": "",
+      "ai_summary": "বিবিসি বাংলার প্রতিবেদন অনুযায়ী, বাংলাদেশে সাম্প্রতিক সময়ে ড্রোন",
+      "approval_status": "pending"
+    },
+    {
+      "source": "BBC Bangla",
+      "title": "চীনের কাছ থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করল বাংলাদেশ",
+      "link": "https://www.bbc.com/bengali/articles/c64ggp3yjl2yo?at_medium=RSS&at_campaign=rss",
+      "description": "বিএনপি সরকারের সময় চুক্তিটি সই হলেও এর কাজ শুরু হয়েছিল সাবেক অন্তর্বর্তী সরকারের মেয়াদে।",
+      "published": "Thu, 24 Dec 2026 14:09:03 GMT",
+      "ai_summary": "চীনের কাছ থেকে ২০টি জে-১০",
+      "approval_status": "pending"
+    },
+    {
+      "source": "BBC Bangla",
+      "title": "বাংকার-বালুর বস্তা: শেখ হাসিনার ঘোষণা ঘিরে সীমান্তে নেওয়া হয়েছে যেসব নিরাপত্তা ব্যবস্থা",
+      "link": "https://www.bbc.com/bengali/articles/cmqxxr55lr1zo?at_medium=RSS&at_campaign=rss",
+      "description": "সীমান্ত রেখা ও চেকপোস্ট ছাড়াও সীমান্তবর্তী বিভিন্ন ইউনিয়ন ও গ্রামের ভেতরের রাস্তায় বিজিবির টহল চলছে। রাস্তায় মাইকিং করা হচ্ছে। ড্রোনসহ আধুনিক প্রযুক্তির ব্যবহার বাড়ানো হয়েছে গত দুই সপ্তাহে।",
+      "published": "Thu, 24 Dec 2026 01:57:58 GMT",
+      "ai_summary": "patrolling border line, checkposts, as well as interior",
+      "approval_status": "pending"
+    }
+  ]
 }
