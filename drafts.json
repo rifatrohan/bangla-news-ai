@@ -1,5 +1,24 @@
 {
-  "created_at": "2026-12-27T03:37:25.539818+00:00",
-  "count": 0,
-  "drafts": []
+  "created_at": "2026-12-27T12:35:36.468611+00:00",
+  "count": 2,
+  "drafts": [
+    {
+      "source": "BBC Bangla",
+      "title": "শেখ হাসিনার দেশে ফেরা নিয়ে এখনো কেন এত বিভ্রান্তি  ও অস্পষ্টতা",
+      "link": "https://www.bbc.com/bengali/articles/cmvgg6z4wq15o?at_medium=RSS&at_campaign=rss",
+      "description": "সোমবার দেশে ফেরার ঘোষণা দিয়েছেন শেখ হাসিনা। শেষ পর্যন্ত আদৌ ঘটবে কি না তা নিয়ে গুরুতর প্রশ্ন থেকেই যাচ্ছে।",
+      "published": "Sun, 27 Dec 2026 01:48:18 GMT",
+      "ai_summary": "বিবিসি বাংলার বরাতে জানা গেছে, সাবেক প্রধানমন্ত্রী শেখ",
+      "approval_status": "pending"
+    },
+    {
+      "source": "BBC Bangla",
+      "title": "ইসরায়েলি গুপ্তহত্যার আশঙ্কায় হামাস প্রধানকে সুরক্ষা দিচ্ছে তুরস্ক, জানালেন ফিলিস্তিনি কর্মকর্তা",
+      "link": "https://www.bbc.com/bengali/articles/c81ddgpwd35ro?at_medium=RSS&at_campaign=rss",
+      "description": "ফিলিস্তিনি ওই কর্মকর্তা দাবি করেছেন, তুরস্ক খলিল আল-হায়াকে জানিয়েছে যে তারা এমন গোপন বার্তা শনাক্ত করেছে, যা সেখানে হামাস নেতাদের হত্যা করার একটি ইসরায়েলি ষড়যন্ত্রের ইঙ্গিত রয়েছে।",
+      "published": "Sun, 27 Dec 2026 09:41:52 GMT",
+      "ai_summary": "নেতাদের হত্যা করার একটি ইসরায়েলি",
+      "approval_status": "pending"
+    }
+  ]
 }
